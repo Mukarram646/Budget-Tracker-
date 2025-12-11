@@ -10,22 +10,25 @@ body {
 
 #main_page_div {
     display: flex;
-    justify-content: center;
-    gap: 20px;
-    flex-wrap: wrap; /* makes them responsive */
 }
 
-#add_sal, #add_exp {
-    background-color: #faf8f3;
+#add_sal {
+    height: 200px;
+    width: 300px;
+    background-color:  #faf8f3;
     box-shadow: 2px 2px 6px grey;
     border-radius: 10px;
     margin: 40px;
-    width: 300px;
 }
 
-/* Heights kept same */
-#add_sal { height: 200px; }
-#add_exp { height: 250px; }
+#add_exp {
+    height: 250px;
+    width: 300px;
+    box-shadow: 2px 2px 6px grey;
+    background-color:  #faf8f3;
+    border-radius: 10px;
+    margin: 40px;
+}
 
 label {
     padding-left: 10px;
@@ -36,7 +39,7 @@ label {
     height: 30px;
     margin-left: 10px;
     width: 270px;
-    background-color: #2d8f7b;
+    background-color:  #2d8f7b;
     border: none;
     border-radius: 3px;
 }
@@ -68,8 +71,6 @@ input[type=number]::-webkit-outer-spin-button {
     box-shadow: 2px 2px 6px grey;
     border-radius: 10px;
     margin-top: 40px;
-    margin-left: auto;
-    margin-right: auto;
 }
 
 .sub_menu {
@@ -89,8 +90,6 @@ input[type=number]::-webkit-outer-spin-button {
     flex-direction: row;
     gap: 50px;
     border-bottom: 0.1px solid black;
-    flex-wrap: wrap;   /* responsive */
-    justify-content: center;
 }
 
 span {
@@ -102,36 +101,48 @@ span {
     scrollbar-width: none;
     overflow-y: scroll;
     margin: 25px;
+    /* background-color: #eae8e5; */
 }
 
 .my_list_div li {
     display: flex;
-    gap: 20px;
+    gap: 40px;
     height: 40px;
-    flex-wrap: wrap;  /* ensures responsiveness */
 }
 
-.my_list_title {
-    width: 150px;
+
+.my_list_title{
+    width: 200px;
+}
+.My_li_amt{
+    width: 200px;
 }
 
-.My_li_amt {
-    width: 150px;
-}
-
-.list_btn1, .list_btn2 {
+.list_btn1 {
     display: flex;
     align-items: center;
     justify-content: center;
     height: 25px;
     width: 30px;
+    color: white;
+    font-size:15px;
+    background-color: #d64545;
     border: none;
     border-radius: 3px;
-    font-size: 15px;
-}
 
-.list_btn1 { background-color: #d64545; color: white; }
-.list_btn2 { background-color: #2d8f7b; color: #f0f4fa; }
+}
+.list_btn2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 25px;
+    width: 30px;
+    color: #f0f4fa;
+    font-size: 15px;
+    background-color: #2d8f7b;
+    border: none;
+    border-radius: 3px;
+}
 
 .pop_up {
     height: 250px;
@@ -144,7 +155,7 @@ span {
 }
 
 #pop_up_container {
-    position: fixed;
+    position: absolute;
     display: none;
     background-color: rgba(0, 0, 0, 0.5);
     width: 100%;
@@ -161,85 +172,18 @@ span {
     border-radius: 3px;
     margin: 3px;
 }
-
-#my_edit_btn {
-    margin-left: 10px;
+#my_edit_btn{
+    margin-left:10px ;
+    
 }
-
 @keyframes mypopup {
     from {
         transform: scale(0.8);
         opacity: 0;
     }
+
     to {
         transform: scale(1);
         opacity: 1;
     }
-}
-
-
-
-@media (max-width: 768px) {
-
-
-    #main_exp_div {
-        width: 95%;
-        height: auto;
-    }
-
-    #add_sal,
-    #add_exp {
-        width: 90%;
-        margin: 20px auto;
-    }
-
-
-    input,
-    .large_btn,
-    .large_btn1 {
-        width: 90%;
-        margin-left: 5%;
-    }
-
-
-    #menu {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 25px;
-    }
-
-  
-    
-    .my_list_div li {
-    display: flex;
-    flex-wrap: nowrap; 
-    gap: 10px;         
-    
-    height: 40px;
-    align-items: center;
-}
-
-
-    .my_list_title,
-.My_li_amt {
-    width: 120px;       
-    
-    flex-shrink: 0;
-}
-
-
-  .list_btn1,
-.list_btn2 {
-    width: 30px;
-    flex-shrink: 0;    
-    
-}
-#reset_all_btn {
-     display: block !important;
-    margin: 10px auto !important;   
-    
-    
-    width: 300px !important;        
-    
-}
 }
