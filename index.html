@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Budget Tracker</title>
+    <link rel="stylesheet" href="./Budget.css">
+    <link rel="icon" type="image/png" href="./ChatGPT Image Nov 6, 2025, 12_25_52 AM.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script> 
+</head>
+
+<body>
+
+     <div id="pop_up_container" >
+        <div class="pop_up">
+
+            <h3 style="padding: 10px;">Add Expense</h3>
+            
+            <label for="ad_title">Expense Title</label>
+            <br>
+            <input type="text" name="" id="ad_title1">
+            <br>
+            
+            <label for="ad_amount">Amount</label>
+            <br>
+            <input type="number" name="" id="ad_amount1">
+            <br><br>
+            <button id="my_edit_btn" style="    background-color: #2d8f7b;" class="large_btn1">Add Expense</button>
+            
+            <button id="my_edit_btn" style=" background-color: #d64545;" onclick="cancel()" class="large_btn1">Cancel</button>
+
+        </div>
+            </div>
+    <div id="main_page_div">
+
+        <!-- Budget Input Div -->
+
+        <div>
+            <div id="add_sal">
+                <h3 style="padding: 10px;">Add Budget</h3>
+                <label for="ad_budget">Add Budget</label>
+                <br>
+                <input type="number" name="" id="ad_budget_input">
+                <br><br>
+                <button onclick="Add_budget_fun()" class="large_btn">Add Budget</button>
+
+            </div>
+            <div id="add_exp">
+                <h3 style="padding: 10px;">Add Expense</h3>
+
+                <label for="ad_title">Expense Title</label>
+                <br>
+                <input type="text" name="" id="ad_title">
+                <br>
+
+                <label for="ad_amount">Amount</label>
+                <br>
+                <input type="number" name="" id="ad_amount">
+                <br><br>
+                <button onclick="add_Expense_func()" class="large_btn">Add Expense</button>
+            </div>
+            <button onclick="dlt_all_func()" id="reset_all_btn" style="margin-left: 40px; height: 30px;
+        width: 300px; background-color: #d64545;border:none; border-radius:3px; box-shadow: 1px 1px 5px gray;">Reset All</button>
+        </div>
+
+        <!-- Budget show Div  -->
+
+        <div id="main_exp_div">
+            <div id="menu">
+                <div class="sub_menu">
+                    <p>Budget : </p> <span id="show_budget"></span>
+
+                </div>
+                <div class="sub_menu">
+                    <p>Expense : </p> <span id="show_expense"> </span>
+
+                </div>
+                <div class="sub_menu">
+                    <p>Balance : </p> <span id="show_balance"> </span>
+
+                </div>
+
+            </div>
+            <h2 style="margin: 5px;">Expense History</h2>
+            <div id="exp_list_div">
+                <ul id="exp_list">
+
+                </ul>
+
+
+
+            </div>
+        </div>
+
+
+    </div>
+
+
+
+   
+    <script src="./Budget.js"></script>
+</body>
+
+</html>
